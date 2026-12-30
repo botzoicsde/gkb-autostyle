@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>GKB AUTOSTYLE SYSTE CO</title>
+<meta name="claude:search" content="Site de prezentare în limba română pentru GKB AUTOSTYLE SYSTE CO, firmă de vopsitorie industrială și automotive. Are pagina principală, pagina Despre noi, servicii, proiecte și contact. Prima imagine este o suprafață lăcuită lucioasă a cărei culoare se poate schimba din mostre. Company website, business landing page, paint shop.">
+<meta name="description" content="Vopsitorie industrială și automotive, pregătirea suprafețelor, polisare, control tehnic de calitate și Water Transfer Printing.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&family=Saira:wdth,wght@112,500..700&display=swap">
+<style>
+:root{color-scheme:light dark;--paint:#a30f1f;--deep:#4a0710;
+--bg:light-dark(#fff,#141213);--ink:light-dark(#171415,#f3efef);--soft:light-dark(#5b5456,#b9b0b2);--line:light-dark(#d9d3d4,#3a3436);--link:light-dark(var(--paint),#fff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big,.brand{font-family:Saira,"Arial Narrow",system-ui,sans-serif;font-stretch:112%;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(33px,5vw,52px)}h2{font-size:clamp(28px,3.8vw,42px)}h3{font-size:21px;line-height:1.25}
+p{margin:0 0 1em;max-width:66ch}p:last-child{margin-bottom:0}
+a{color:inherit;text-underline-offset:4px}
+img,canvas{max-width:100%;display:block}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+[hidden]{display:none!important}
+.w{max-width:1240px;margin:auto}
+.band{padding:clamp(48px,7vw,96px) max(5vw,18px)}
+.lead{font-size:clamp(19px,2.1vw,23px);line-height:1.45}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(28px,6vw,88px)}
+
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,18px)}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:4px 28px;flex-wrap:wrap}
+.brand{font-size:18px;text-decoration:none;padding:14px 0;white-space:nowrap}
+nav{display:flex;gap:clamp(14px,2.4vw,30px)}
+nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-size:16px;white-space:nowrap;border-bottom:3px solid transparent;border-top:3px solid transparent}
+nav a:hover,nav a[aria-current]{border-bottom-color:var(--link)}
+
+.hero{position:relative;background:linear-gradient(160deg,var(--paint),var(--deep));color:#fff;overflow:hidden}
+.hero canvas{position:absolute;inset:0;width:100%;height:100%}
+.hero .in{position:relative;min-height:min(78vh,720px);display:flex;flex-direction:column;justify-content:space-between;gap:48px;padding:clamp(36px,6vw,76px) max(5vw,18px) 28px}
+.hero .w{width:100%;margin:0 auto}
+.hero h1{max-width:15ch;margin-bottom:20px}
+.hero .lead{max-width:40ch}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:#fff;color:#171415;font-weight:600;text-decoration:none;border-radius:4px;margin-top:10px}
+.btn:hover{background:#ece6e7}
+.sw{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px}
+.sw span{margin-right:6px}
+.sw button{width:60px;height:44px;border:2px solid #ffffff80;border-radius:4px;cursor:pointer;padding:0}
+.sw button[aria-pressed=true]{border:3px solid #fff;box-shadow:0 0 0 2px #0008}
+
+.sv a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4px clamp(28px,6vw,88px);padding:22px 0;border-top:1px solid var(--line);text-decoration:none}
+.sv a:last-child{border-bottom:1px solid var(--line)}
+.sv a:hover h3{text-decoration:underline;text-decoration-thickness:2px}
+.sv h3{font-size:clamp(21px,2.4vw,27px)}.sv p{color:var(--soft)}
+
+.paint{background:var(--deep);color:#fff}
+.names{display:flex;flex-wrap:wrap;gap:4px 1.1em;font-size:clamp(27px,3.3vw,42px);margin:36px 0 40px;padding:0;list-style:none}
+
+/* secțiune prin straturile de vopsea */
+.coat{list-style:none;margin:36px 0 0;padding:0;counter-reset:c}
+.coat li{counter-increment:c;display:grid;grid-template-columns:2ch minmax(0,4fr) minmax(0,7fr);gap:6px clamp(16px,3vw,40px);padding:26px max(5vw,18px,calc(50vw - 620px));color:#fff}
+.coat li::before{content:counter(c);font:600 21px/1.25 Saira,sans-serif}
+.coat li>*{max-width:62ch}
+.coat li:nth-child(1){background:#d3d0cf;color:#171415}
+.coat li:nth-child(2){background:#6b6567}
+.coat li:nth-child(3){background:var(--deep)}
+.coat li:nth-child(4){background:var(--paint)}
+.coat li:nth-child(5){background:linear-gradient(100deg,var(--paint) 20%,color-mix(in srgb,var(--paint) 78%,#fff) 46%,var(--paint) 62%,var(--deep))}
+.wide{padding-left:0;padding-right:0;padding-bottom:0}.wide>.w{max-width:none;padding:0 max(5vw,18px,calc(50vw - 620px))}
+
+.dom{border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) 0}
+.dom h2{font-size:clamp(25px,3vw,34px)}
+.dom:last-child{padding-bottom:0}
+ul.l{margin:4px 0 1.2em;padding:0;list-style:none;columns:2;column-gap:36px}
+ul.l li{break-inside:avoid;padding:9px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.paint ul.l li{border-color:#ffffff45}
+.tower{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:stretch}
+.tower img{width:100%;height:100%;max-height:900px;object-fit:cover;object-position:50% 25%}
+.tower>div{padding:clamp(40px,6vw,88px) max(5vw,18px) clamp(40px,6vw,88px) clamp(18px,5vw,80px);align-self:center;max-width:720px}
+.tower h2,.jd h2{margin-bottom:22px}
+.ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.ph figure{margin:0}.ph img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover}.ph figcaption{padding-top:10px;font-size:15px;color:var(--soft)}
+.dip{list-style:none;padding:0;margin:40px 0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px clamp(20px,3vw,40px);counter-reset:d}
+.dip li{counter-increment:d;grid-column:span 2;border-top:3px solid var(--link);padding-top:14px}
+.dip li:nth-child(n+4){grid-column:span 3}
+.dip h3{margin-bottom:10px}.dip h3::before{content:counter(d) ". "}
+.dip p{font-size:16px}
+.cd{margin:0}.cd div{display:grid;grid-template-columns:8em minmax(0,1fr);padding:14px 0;border-bottom:1px solid #ffffff45}.cd dd{margin:0;opacity:.85}
+footer{background:var(--deep);color:#fff;padding:22px max(5vw,18px);border-top:1px solid #ffffff45}
+footer .w{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between}
+@media(max-width:760px){
+.two,.sv a,.tower{grid-template-columns:minmax(0,1fr)}
+.tower img{height:auto;max-height:none;aspect-ratio:4/5}
+.dip li,.dip li:nth-child(n+4){grid-column:1/-1}
+.coat li{grid-template-columns:2ch minmax(0,1fr)}.coat p{grid-column:2}
+.brand{padding:10px 0 0}nav{width:100%;justify-content:space-between}nav a{font-size:15px}
+html{scroll-padding-top:104px}}
+@media(max-width:460px){.ph{grid-template-columns:minmax(0,1fr)}.sw button{width:44px}.sw span{width:100%}ul.l{columns:1}nav{gap:8px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<a class="brand" href="#acasa">GKB AUTOSTYLE SYSTE CO</a>
+<nav aria-label="Meniu principal"><a href="#acasa">Acasă</a><a href="#despre">Despre noi</a><a href="#proiecte">Proiecte</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="acasa" data-view>
+<section class="hero"><canvas id="lac" aria-hidden="true"></canvas><div class="in">
+<div class="w"><h1>Performanță, precizie și calitate în fiecare detaliu!</h1>
+<p class="lead">Vopsitorie industrială și automotive, pregătirea suprafețelor, polisare și control tehnic de calitate.</p>
+<a class="btn" href="#servicii">Vezi serviciile</a></div>
+<div class="w sw" id="sw"><span>Alege nuanța</span></div>
+</div></section>
+
+<section class="band"><div class="w two">
+<h2>Transformăm experiența și pasiunea pentru excelență în rezultate de calitate</h2>
+<div><p class="lead">Cu peste 4 ani de experiență în domeniul vopsitoriei industriale și automotive, oferim servicii specializate, realizate cu profesionalism, atenție la detalii și respectarea celor mai înalte standarde de calitate.</p>
+<p>Activitatea noastră acoperă o gamă variată de servicii, de la pregătirea materialelor și operațiunile de polisare, până la vopsitorie industrială și automotive și control tehnic de calitate.</p>
+<p>Punem accent pe fiecare etapă a procesului de lucru, deoarece știm că un rezultat excelent se obține prin precizie, responsabilitate și implicare.</p>
+<p>Misiunea noastră este să oferim soluții de încredere, rezultate durabile și servicii la standarde profesionale, construind parteneriate bazate pe calitate și seriozitate.</p></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="w ph">
+<figure><img src="cabina-vopsire.jpg" width="1000" height="801" loading="lazy" alt="Vopsitor în combinezon alb și mască, pulverizând vopsea pe piese metalice suspendate în cabină"><figcaption>Vopsire în cabină, pe piese metalice suspendate</figcaption></figure>
+<figure><img src="jante.jpg" width="816" height="540" loading="lazy" alt="Jante mari, vopsite în roșu-portocaliu, suspendate pe o linie de vopsire"><figcaption>Jante vopsite, pe linia de producție</figcaption></figure>
+</div></section>
+
+<section class="band" id="servicii" style="padding-top:0"><div class="w">
+<h2 style="margin-bottom:28px">Serviciile noastre</h2>
+<div class="sv">
+<a href="#vopsitorie"><h3>Vopsitorie industrială și automotive</h3><p>Vopsire statică/electrostatică și produse pe bază de solvent, pentru piese auto, agricole și industriale.</p></a>
+<a href="#pregatire"><h3>Pregătirea materialelor și a suprafețelor</h3><p>Verificarea și pregătirea pieselor înainte de vopsire, pentru aderență și uniformitate.</p></a>
+<a href="#polisare"><h3>Polisare și finisare</h3><p>Fiecare suprafață, tratată după material și nivelul de finisare solicitat.</p></a>
+<a href="#control"><h3>Control tehnic de calitate</h3><p>Verificare pe parcursul etapelor de lucru, nu doar la finalul producției.</p></a>
+<a href="#hidrografie"><h3>Water Transfer Printing</h3><p>Modele decorative aplicate pe suprafețe tridimensionale prin tehnologia hidrografică.</p></a>
+</div></div></section>
+
+<section class="paint band wide"><div class="w">
+<h2>Automotive Premium – Unde perfecțiunea se regăsește în fiecare detaliu</h2>
+<ul class="names big"><li>Audi</li><li>Porsche</li><li>Volkswagen</li><li>Bugatti</li><li>Lamborghini</li></ul>
+<div class="two"><p class="lead">Experiența noastră în domeniul automotive nu se limitează la procesele industriale standard. De-a lungul activității, am avut oportunitatea de a participa la proiecte speciale destinate unor mărci de prestigiu din industria auto europeană.</p>
+<div><p>Am fost implicați în realizarea unor comenzi speciale, care au presupus pregătirea, vopsirea și polisarea unor componente automotive cu cerințe ridicate de calitate și finisare.</p>
+<p>O parte importantă a activității noastre a constat în lucrul cu nuanțe speciale, culori preferențiale și game de lacuri specifice mărcilor premium, unde fiecare detaliu al procesului de execuție trebuie tratat cu maximă atenție.</p></div></div>
+<h3 style="margin-top:52px">Procesul de lucru a presupus parcurgerea unor etape riguroase</h3></div>
+<ol class="coat">
+<li><h3>Pregătirea componentelor</h3><p>Tratarea și pregătirea atentă a suprafețelor, astfel încât acestea să fie corespunzătoare pentru aplicarea sistemelor de vopsire.</p></li>
+<li><h3>Pregătirea culorilor speciale</h3><p>Utilizarea nuanțelor și sistemelor de vopsire solicitate pentru fiecare comandă, cu respectarea specificațiilor tehnice și a cerințelor beneficiarului.</p></li>
+<li><h3>Aplicarea vopselei</h3><p>Realizarea operațiunilor de vopsire cu atenție deosebită asupra uniformității, aspectului și calității stratului aplicat.</p></li>
+<li><h3>Aplicarea lacurilor premium</h3><p>Utilizarea sistemelor de lac specifice comenzilor, urmărind obținerea unui finisaj corespunzător cerințelor estetice și tehnice.</p></li>
+<li><h3>Polisarea și finisarea finală</h3><p>Operațiuni executate cu precizie, pentru evidențierea aspectului final și obținerea unui nivel superior de finisare.</p></li>
+</ol></section>
+
+<section class="band"><div class="w two">
+<p class="lead">În acest segment, fiecare componentă reprezintă o responsabilitate aparte. Diferențele subtile de nuanță, uniformitatea suprafeței, calitatea lacului și aspectul final sunt elemente care necesită experiență, răbdare și o atenție deosebită.</p>
+<div><h2 style="margin-bottom:20px">Confidențialitate și profesionalism</h2>
+<p>Având în vedere natura specială a comenzilor și cerințele de confidențialitate asociate proiectelor automotive premium, anumite informații, imagini și materiale video privind piesele asupra cărora am lucrat nu pot fi făcute publice.</p>
+<p>Respectăm cu strictețe aceste cerințe și considerăm confidențialitatea o parte importantă a profesionalismului nostru.</p>
+<p><strong>GKB AUTOSTYLE SYSTE CO – Experiență în proiecte premium, unde calitatea nu lasă loc compromisurilor.</strong></p></div>
+</div></section>
+</main>
+
+<main id="despre" data-view>
+<section class="paint band"><div class="w two">
+<h1>Experiență, profesionalism și calitate în fiecare etapă a procesului de producție</h1>
+<div><p class="lead">GKB AUTOSTYLE SYSTE CO este o companie specializată în servicii de vopsitorie industrială și automotive, pregătirea suprafețelor, polisare și control tehnic de calitate, având la bază peste 4 ani de experiență practică în mediul industrial.</p>
+<p>De-a lungul activității noastre, am acumulat experiență în cadrul unor proiecte complexe, desfășurate în colaborare cu firme subcontractoare care furnizează servicii și personal specializat către companii de renume din industria automotive, agricolă și industrială, precum și către dezvoltatori implicați în proiecte de construcții de anvergură.</p>
+<p>Activitatea noastră se desfășoară prin contracte de închiriere și punere la dispoziție a forței de muncă specializate, contribuind direct la realizarea proceselor de producție, finisare și verificare a calității în cadrul unităților industriale partenere.</p>
+<p>Experiența acumulată ne-a oferit oportunitatea de a lucra cu o varietate largă de materiale, componente și suprafețe, de a respecta proceduri tehnice specifice și de a ne adapta cerințelor de calitate impuse de fiecare proiect în parte.</p></div>
+</div></section>
+
+<section class="band"><div class="w">
+<h2 style="margin-bottom:36px">Domeniile noastre de activitate</h2>
+<article class="dom two" id="vopsitorie"><h2>Vopsitorie industrială și automotive</h2><div>
+<p>O componentă importantă a activității noastre o reprezintă executarea operațiunilor de vopsire pentru piese și componente destinate industriei automotive, agricole și industriale.</p>
+<p>Am participat la procese de vopsire a unei game variate de componente metalice, utilizând sisteme de vopsire statică/electrostatică și produse pe bază de solvent, în funcție de specificațiile tehnice și cerințele fiecărui proiect.</p>
+<p><strong>Printre componentele asupra cărora am desfășurat activități se numără:</strong></p>
+<ul class="l"><li>Jante destinate tractoarelor și utilajelor agricole</li><li>Contragreutăți pentru roțile tractoarelor</li><li>Grile pentru admisia aerului</li><li>Componente ale sistemelor de evacuare</li><li>Elemente de caroserie și alte componente metalice</li><li>Piese industriale cu diferite forme, dimensiuni și cerințe de finisare</li></ul>
+<p>Fiecare operațiune de vopsire presupune respectarea unor etape esențiale: identificarea cerințelor tehnice, pregătirea suprafeței, aplicarea materialului de acoperire și verificarea rezultatului final.</p>
+<p>Acordăm o atenție deosebită uniformității stratului de vopsea, aspectului vizual, aderenței și respectării specificațiilor tehnice aplicabile.</p></div></article>
+<article class="dom two" id="pregatire"><h2>Pregătirea materialelor și a suprafețelor</h2><div>
+<p class="lead">Considerăm că un finisaj de calitate începe întotdeauna cu o pregătire corectă.</p>
+<p>În cadrul proceselor industriale, pregătirea materialelor reprezintă o etapă fundamentală pentru obținerea unei suprafețe corespunzătoare aplicării sistemelor de vopsire.</p>
+<p>Activitățile noastre includ operațiuni de pregătire a pieselor înainte de vopsire, verificarea stării suprafețelor, identificarea eventualelor imperfecțiuni și respectarea etapelor de lucru stabilite prin procedurile tehnologice.</p>
+<p>O pregătire corespunzătoare contribuie la obținerea unei aderențe optime, la uniformitatea finisajului și la reducerea riscului apariției defectelor ulterioare.</p></div></article>
+<article class="dom two" id="polisare"><h2>Polisare și finisare</h2><div>
+<p>Polisarea reprezintă o etapă importantă în obținerea unui aspect estetic corespunzător și a unui finisaj de calitate.</p>
+<p>Prin operațiunile de polisare și finisare, urmărim îmbunătățirea aspectului suprafețelor, eliminarea imperfecțiunilor admise de procedurile tehnologice și obținerea unui rezultat conform cerințelor proiectului.</p>
+<p>Fiecare suprafață este tratată în funcție de material, caracteristicile acesteia și nivelul de finisare solicitat.</p>
+<p>Punem accent pe atenția la detalii, precizia execuției și respectarea cerințelor tehnice, deoarece diferența dintre un rezultat obișnuit și unul profesional se regăsește adesea în calitatea finisajelor.</p></div></article>
+<article class="dom two" id="control"><h2>Control tehnic de calitate</h2><div>
+<p>Controlul calității reprezintă o parte esențială a activității noastre și este urmărit pe parcursul etapelor de lucru, nu doar la finalul procesului de producție.</p>
+<p>Înțelegem importanța respectării standardelor industriale și a cerințelor impuse de beneficiari, motiv pentru care acordăm atenție verificării componentelor și identificării eventualelor neconformități.</p>
+<p><strong>Activitățile de control pot include:</strong></p>
+<ul class="l"><li>Verificarea vizuală a pieselor și suprafețelor</li><li>Identificarea defectelor de vopsire și finisare</li><li>Verificarea uniformității și aspectului stratului de vopsea</li><li>Identificarea zgârieturilor, impurităților și a altor imperfecțiuni</li><li>Separarea pieselor neconforme, conform procedurilor aplicabile</li><li>Verificarea respectării cerințelor de calitate ale beneficiarului</li></ul>
+<p>Obiectivul nostru este ca fiecare piesă să parcurgă etapele de verificare necesare înainte de a fi considerată corespunzătoare pentru următoarea etapă a fluxului de producție.</p></div></article>
+</div></section>
+
+<section id="hidrografie"><div class="band" style="padding-top:0"><div class="w">
+<div class="two"><h2>Water Transfer Printing – Finisaje decorative prin tehnologia hidrografică</h2>
+<div><p>Un alt domeniu în care am acumulat experiență practică este reprezentat de tehnologia <strong>Water Transfer Printing (hidrografie)</strong>, un procedeu specializat de aplicare a modelelor decorative pe suprafețe tridimensionale, oferind posibilitatea obținerii unor finisaje cu aspect natural și un nivel ridicat de detaliu.</p>
+<p>În cadrul unuia dintre proiectele noastre, am participat la realizarea finisajelor decorative pentru o serie de elemente destinate <strong>Moscheii din Mecca</strong>, utilizând folie hidrografică cu textură și aspect de lemn.</p>
+<p>Procesul de execuție a presupus parcurgerea mai multor etape tehnologice, fiecare având un rol esențial în obținerea unui rezultat final de calitate.</p></div></div>
+<div class="ph" style="margin-top:44px">
+<figure><img src="folie-hidrografica.jpg" width="600" height="398" loading="lazy" alt="Folie hidrografică cu model de lemn, întinsă pe masa de lucru lângă o cască de protecție"><figcaption>Folie hidrografică cu textură de lemn</figcaption></figure>
+<figure><img src="baie-transfer.jpg" width="600" height="398" loading="lazy" alt="O cască este introdusă în baia de transfer, prin folia cu model de lemn"><figcaption>Transferul modelului în baia de apă</figcaption></figure>
+</div>
+<ol class="dip">
+<li><h3>Pregătirea suprafeței</h3><p>Prima etapă a constat în pregătirea atentă a elementelor, prin curățarea, degresarea și tratarea suprafețelor, precum și prin eliminarea eventualelor imperfecțiuni. O pregătire corectă este esențială pentru asigurarea aderenței straturilor aplicate ulterior și pentru obținerea unui finisaj uniform.</p></li>
+<li><h3>Aplicarea stratului de fond (grund și bază de culoare)</h3><p>După pregătirea suprafețelor, a urmat aplicarea stratului de fond, în conformitate cu cerințele tehnice ale procesului hidrografic. Această etapă are rolul de a crea suportul necesar transferului decorativ și de a asigura o bază corespunzătoare pentru obținerea nuanței și aspectului dorit.</p></li>
+<li><h3>Aplicarea foliei hidrografice</h3><p>Transferul modelului decorativ reprezintă etapa centrală a procesului. Folia hidrografică, având un model cu textură de lemn, este pregătită și activată în condiții controlate, după care elementele sunt introduse în baia de transfer pentru imprimarea modelului pe suprafața acestora.</p><p>Această operațiune necesită precizie, experiență și control atent al parametrilor de lucru, pentru a obține o distribuție uniformă a modelului, fără deformări sau imperfecțiuni vizibile.</p></li>
+<li><h3>Curățarea și pregătirea pentru protecția finală</h3><p>După transferul modelului decorativ, piesele sunt supuse operațiunilor specifice de curățare și pregătire, pentru eliminarea reziduurilor și asigurarea condițiilor optime pentru aplicarea stratului protector.</p></li>
+<li><h3>Aplicarea lacului de protecție</h3><p>Ultima etapă constă în aplicarea lacului transparent, care are rolul de a proteja finisajul decorativ și de a-i conferi aspectul final dorit.</p><p>Lăcuirea contribuie la protejarea modelului împotriva factorilor externi, la obținerea unei suprafețe uniforme și la evidențierea texturii decorative cu aspect de lemn.</p></li>
+</ol>
+<div class="two"><p>Prin parcurgerea atentă a tuturor acestor etape, urmărim obținerea unor finisaje decorative de calitate, care îmbină aspectul estetic cu protecția și durabilitatea suprafețelor.</p>
+<p class="lead">Pentru noi, fiecare tehnologie reprezintă o nouă oportunitate de a demonstra că precizia, experiența și atenția la detalii fac diferența în rezultatul final.</p></div>
+</div></div></section>
+
+<section class="paint" id="proiecte">
+<div class="band"><div class="w"><div class="two" style="margin-bottom:clamp(44px,6vw,80px)"><h2>Experiență în proiecte industriale de anvergură</h2><p class="lead">Experiența noastră este susținută de participarea la proiecte desfășurate în colaborare cu organizații și companii din domenii industriale diferite.</p></div>
+<div class="two jd"><div><h2>John Deere</h2><p class="lead">Industria agricolă</p></div><div>
+<p>Un exemplu important al experienței noastre îl reprezintă participarea la procesele de vopsire a unei game variate de componente destinate companiei <strong>John Deere</strong>, unul dintre numele importante ale industriei de utilaje agricole.</p>
+<p>În cadrul acestor activități, am lucrat cu numeroase componente metalice, printre care:</p>
+<ul class="l"><li>Jante pentru tractoare</li><li>Contragreutăți pentru roți</li><li>Grile de admisie a aerului</li><li>Componente ale sistemelor de evacuare</li><li>Elemente de caroserie</li><li>Diverse alte componente utilizate în construcția utilajelor agricole</li></ul>
+<p>Aceste proiecte ne-au oferit experiență practică în lucrul cu piese industriale diverse și în respectarea cerințelor specifice proceselor de vopsire și control al calității.</p></div></div></div></div>
+<div class="tower"><img src="grand-tower.jpg" width="1067" height="1600" alt="Grand Tower din Frankfurt, turn rezidențial alb cu balcoane ondulate, văzut de sus deasupra orașului"><div>
+<h2>Grand Tower Frankfurt</h2><p class="lead">Proiecte de construcții și dezvoltare – RIVA</p>
+<p>Un alt proiect relevant la care am participat este <strong>Grand Tower Frankfurt</strong>, realizat de dezvoltatorul RIVA, în Frankfurt, Germania.</p>
+<p>În cadrul acestui proiect, am contribuit la operațiunile de vopsire a elementelor metalice amplasate la exteriorul clădirii, participând la realizarea finisajelor pentru componentele utilizate în arhitectura exterioară a construcției.</p>
+<p>Această experiență ne-a oferit oportunitatea de a lucra într-un proiect de construcții de amploare, unde precizia execuției, aspectul estetic și calitatea finisajelor au avut un rol important.</p>
+<p>Participarea la astfel de proiecte demonstrează capacitatea noastră de adaptare la cerințe tehnice diverse și la standardele de lucru specifice proiectelor industriale și de construcții.</p></div></div></section>
+
+<section class="band"><div class="w">
+<div class="two"><h2>Calitatea – principiul care ne definește activitatea</h2><div>
+<p class="lead">Pentru noi, calitatea nu reprezintă doar rezultatul final, ci o responsabilitate prezentă în fiecare etapă a procesului de lucru.</p>
+<p>De la pregătirea inițială a materialelor până la aplicarea vopselei, finisare și controlul tehnic, fiecare operațiune are un rol important în obținerea unui produs corespunzător.</p>
+<p><strong>Punem accent pe:</strong></p>
+<ul class="l"><li>Respectarea procedurilor tehnologice</li><li>Atenția la detalii în fiecare etapă</li><li>Responsabilitate și disciplină în procesul de lucru</li><li>Adaptabilitate la cerințele beneficiarilor</li><li>Respectarea standardelor de calitate impuse de proiect</li><li>Îmbunătățirea continuă a modului de lucru</li></ul></div></div>
+<div class="dom two" style="margin-top:clamp(36px,5vw,64px)"><h2>Partenerul potrivit pentru proiecte industriale</h2><div>
+<p>GKB AUTOSTYLE SYSTE CO se adresează atât companiilor care au nevoie de personal specializat pentru activități industriale și automotive, cât și clienților persoane fizice care caută servicii profesionale de pregătire, vopsire și finisare.</p>
+<p>Ne dorim să construim colaborări bazate pe încredere, seriozitate și rezultate, oferind flexibilitate și implicare în fiecare proiect.</p>
+<p><strong>GKB AUTOSTYLE SYSTE CO – Experiență dobândită în industrie. Calitate demonstrată prin fiecare etapă de lucru.</strong></p></div></div>
+</div></section>
+</main>
+
+<section class="paint band" id="contact"><div class="w two">
+<div><h2 style="margin-bottom:18px">Contact</h2><p class="lead">Pentru companii și persoane fizice.</p></div>
+<dl class="cd"><div><dt>Telefon</dt><dd>de completat</dd></div><div><dt>E-mail</dt><dd>de completat</dd></div><div><dt>Adresă</dt><dd>de completat</dd></div></dl>
+</div></section>
+<footer><div class="w"><strong>GKB AUTOSTYLE SYSTE CO</strong><span>Calitatea se vede în fiecare detaliu!</span></div></footer>
+
+<script>{
+const root=document.documentElement,$=i=>document.getElementById(i);
+
+/* Pagini: fiecare secțiune cu id aparține unei pagini; #contact rămâne pe pagina curentă */
+const views=[...document.querySelectorAll('[data-view]')],links=[...document.querySelectorAll('nav a')];
+let cur=views[0];
+const go=first=>{
+  const id=location.hash.slice(1),t=$(id),v=t&&t.closest('[data-view]');
+  if(v)cur=v;else if(!t)cur=views[0];
+  views.forEach(x=>x.hidden=x!==cur);
+  const on=['proiecte','contact'].includes(id)?id:cur.id;
+  links.forEach(a=>a.hash==='#'+on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(t&&t!==cur)t.scrollIntoView();else if(!first||t)scrollTo(0,0);
+  draw();
+};
+
+/* Suprafața lăcuită sub tuburile de lumină ale cabinei de vopsit */
+const cv=$('lac'),gl=cv.getContext('webgl',{preserveDrawingBuffer:true});
+let U,rgb=[.64,.06,.12],mx=.5,my=.5,raf=0;
+if(gl){
+  const fs=`precision highp float;uniform vec2 R,M;uniform vec3 C;
+float h(vec2 p){float a=p.y-.30-.22*sin(p.x*.9+.4),b=p.y+.42+.16*p.x-.10*p.x*p.x;
+return -.16*p.x*p.x-.22*p.y*p.y-.17*sqrt(a*a+.016)+.15*sqrt(b*b+.02);}
+float n(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec2 p=(gl_FragCoord.xy*2.-R)/min(R.y,R.x*1.1);p.x-=.35;float e=.004;
+vec3 N=normalize(vec3(h(p-vec2(e,0.))-h(p+vec2(e,0.)),h(p-vec2(0.,e))-h(p+vec2(0.,e)),2.*e));
+vec3 V=normalize(vec3(p.x*.12,.55+p.y*.1,-1.)),r=reflect(V,N);
+vec2 q=r.xy/max(r.z,.15)+(M-.5)*vec2(.5,-.35);
+float s=q.y*1.5+q.x*.42,t=abs(fract(s)-.5);
+float tube=smoothstep(.085,.05,t),glow=exp(-t*7.);
+float L=clamp(dot(N,normalize(vec3(.35,.75,.8))),0.,1.);
+float F=.05+.95*pow(1.-clamp(dot(-V,N)/length(V),0.,1.),4.);
+float k=n(floor(gl_FragCoord.xy/1.5));
+vec3 c=C*(.10+1.05*pow(L,2.2))+C*glow*.55+C*pow(k,24.)*L*.8;
+c+=vec3(1.,.97,.95)*tube*(.42+F*.9)+glow*.05;
+float x=gl_FragCoord.x/R.x;c*=mix(.34,1.,smoothstep(.12,.68,x+(R.x<R.y*1.1?-.22:0.)));
+gl_FragColor=vec4(pow(c/(1.+c*.18),vec3(.92)),1.);}`;
+  const P=gl.createProgram();
+  [[gl.VERTEX_SHADER,'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'],[gl.FRAGMENT_SHADER,fs]].forEach(([k,s])=>{const o=gl.createShader(k);gl.shaderSource(o,s);gl.compileShader(o);gl.attachShader(P,o)});
+  gl.linkProgram(P);
+  if(gl.getProgramParameter(P,gl.LINK_STATUS)){
+    gl.useProgram(P);gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);gl.bindAttribLocation(P,0,'a');
+    gl.vertexAttribPointer(gl.getAttribLocation(P,'a'),2,gl.FLOAT,false,0,0);
+    U={R:gl.getUniformLocation(P,'R'),M:gl.getUniformLocation(P,'M'),C:gl.getUniformLocation(P,'C')};
+  }
+}
+function draw(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;
+  if(!U||!cv.clientWidth){if(!U)cv.style.display='none';return}
+  const d=Math.min(devicePixelRatio||1,1.5),w=Math.round(cv.clientWidth*d),H=Math.round(cv.clientHeight*d);
+  if(cv.width!==w||cv.height!==H){cv.width=w;cv.height=H}
+  gl.viewport(0,0,w,H);gl.uniform2f(U.R,w,H);gl.uniform2f(U.M,mx,my);gl.uniform3fv(U.C,rgb);gl.drawArrays(gl.TRIANGLES,0,3)})}
+const ro=new ResizeObserver(draw);ro.observe(cv);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)cv.parentNode.addEventListener('pointermove',e=>{const b=cv.getBoundingClientRect();mx=(e.clientX-b.left)/b.width;my=(e.clientY-b.top)/b.height;draw()});
+
+/* Nuanțe: [nume, culoare, ton închis] */
+const tones=[['Roșu','#a30f1f','#4a0710'],['Albastru','#0f4fa8','#08254f'],['Verde','#14603f','#092e1f'],['Violet','#6a2268','#321031'],['Grafit','#55585c','#232527']];
+const pick=i=>{const [,a,b]=tones[i];root.style.setProperty('--paint',a);root.style.setProperty('--deep',b);
+  rgb=[1,3,5].map(k=>parseInt(a.slice(k,k+2),16)/255);
+  document.querySelectorAll('#sw button').forEach((x,j)=>x.setAttribute('aria-pressed',i===j));
+  try{localStorage.setItem('gkb-nuanta',i)}catch(e){}draw()};
+$('sw').insertAdjacentHTML('beforeend',tones.map(([n,a],i)=>`<button id="nuanta-${i}" aria-label="${n}" title="${n}" style="background:${a}"></button>`).join(''));
+document.querySelectorAll('#sw button').forEach((b,i)=>b.onclick=()=>pick(i));
+let saved=0;try{saved=+localStorage.getItem('gkb-nuanta')||0}catch(e){}
+pick(tones[saved]?saved:0);
+
+addEventListener('hashchange',()=>go());
+/* click repetat pe același link */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.hash===location.hash){e.preventDefault();go()}});
+go(true);
+}</script>
+</body>
+</html>
